@@ -1,0 +1,25 @@
+# Build Output
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio
+.vs/
+*.Studio
+*.user
+
+# Visual Studio Code
+.vscode/
+
+# .NET
+artifacts/
+
+#NUGet
+*.nupkg
+.nuget/
+
+# Windows
+Thumbs.db
+desktop.ini
